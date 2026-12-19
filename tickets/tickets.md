@@ -24,4 +24,5 @@ If you would like to escalate a ticket, click on the ticket in the **Tickets Lis
 
 To change the status, go to **Status**. You can then select **Open**, **Pending**, **Resolved**, and **Closed**.
 ![ticket-properties](images/ticket-properties.png).
+
 If you choose **Resolved**, you must provide a resolution note detailing how you solved the issue.
