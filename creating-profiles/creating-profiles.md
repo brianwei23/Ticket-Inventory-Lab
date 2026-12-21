@@ -1,9 +1,9 @@
 # Requesters
-**Video link**: https://youtu.be/iSaCIHL8_xs?si=H3XmVMYXMvPI2G5I&t=104
+**Video Link**: https://youtu.be/iSaCIHL8_xs?si=H3XmVMYXMvPI2G5I&t=104
 
 **Requesters** are end-users of a company that encounter a technical issue and would like for it to be solved.
 
-To add a requester, go to the three dots at the left side bar, then click on ``Admin``.
+To add a requester, go to the three dots at the left side bar, then click on **Admin**.
 ![admin](images/admin.png)
 
 Go down to the **User Management** section. Then click on **Requesters**. You should see the page below.
@@ -22,7 +22,7 @@ Once you are done, you should have a requester profile like below.
 
 **Departments** are sub-organizations within a company that deal with different responsibilities.
 
-Back in the **Admin** page, go to the **User Management** page and click on **Departments**.
+Back in the **Admin** page, go to the **User Management** section and click on **Departments**.
 
 Here you can see the list of departments:
 ![dept-list](images/dept-list.png)
@@ -42,6 +42,7 @@ In the **Admin** page, go to the **User Management** section and click on **Agen
 ![agent-list](images/agent-list.png)
 
 To create a new agent, go to **Add Agent** on the top right. Next you fill out the form containing details such as email, name, title, phone numbers, time zone, ticket load, department, and reporting manager. Once you are done, click **Add** on the bottom right. The form looks like this:
+
 ![agent-form](images/agent-form.png)
 
 Once you are done, you should be able to view the agent's profile:

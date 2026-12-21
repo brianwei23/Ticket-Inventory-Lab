@@ -1,7 +1,7 @@
 # Ticket Creation
 **Video Link**: https://youtu.be/iSaCIHL8_xs?si=J_wW4z_erTSHqlKE&t=1265
 
-Go to the **Create** button at the top right then click **Ticket**.
+Go to the **Create** button at the top right, then click **Ticket**.
 
 Here you fill out details such as requester, subject, where you got notified, status of the ticket, urgency, impact, and priority. You can also choose which agent is assigned the ticket. Make sure to be detailed on what the issue is. Then choose the correct category for the ticket and choose a planned start/end date.
 

@@ -13,9 +13,9 @@ Here you can see the list of assets you have. You can view details such as the n
 
 To create a new asset, click the **Add new** button at the top right.
 
-Here you fill out details of the device, including name of the device, management, and functional owners (usually the head of department asset is assigned to). 
+Here you fill out details of the device, including name of the device, management, and functional owners (usually the head of department the asset is assigned to). 
 
-Further down, you will input details such as the department, who the asset is assigned to, state, impact, serial numbers (assigned by manufacturer), asset numbers (assigned by company).
+Further down, you will input details such as the department, who the asset is assigned to, state, impact, serial numbers (assigned by manufacturer), and asset numbers (assigned by company).
 
 You can record OS details by going to the **Operating system installation**. Here you can input the operating system the asset uses, the version, and license key.
 
